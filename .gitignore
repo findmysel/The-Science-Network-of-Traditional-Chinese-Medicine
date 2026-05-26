@@ -1,0 +1,65 @@
+# ===== Dependencies =====
+node_modules/
+**/node_modules/
+
+# ===== Build outputs =====
+**/target/
+**/dist/
+**/build/
+*.class
+*.jar
+*.war
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# ===== Claude / AI tooling =====
+.claude/
+
+# ===== Logs =====
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+
+# ===== Env / Secrets =====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ===== Maven =====
+.mvn/
+mvnw
+mvnw.cmd
+
+# ===== Misc =====
+*.tmp
+*.bak
+*.swp
+
+# ===== Personal / Course materials (do not publish) =====
+*.doc
+*.docx
+中医文化科普.*
+设计报告*
+doc-content.txt
+extract-docs.js
+read-doc.js
+屏幕截图*.png
+屏幕截图*.jpg
